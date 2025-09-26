@@ -1,0 +1,27 @@
+﻿@model AddModel
+
+<h1>Sum of two numbers using MVC Core</h1>
+<hr />
+<form asp-action="Index" asp-controller="Add" method="post">
+    <table>
+        <tr>
+            <td>Enter first number </td>
+            <td> <input asp-for="firstNum" /> </td>
+        </tr>
+        <tr>
+            <td>Enter second number </td>
+            <td> <input asp-for="secondNum" /> </td>
+        </tr>
+        <tr>
+            <td></td>
+            <td> <input type="submit" value="Submit"/> </td>
+        </tr>
+    </table>
+   
+</form>
+@if (Model!=null)
+{
+    <div>
+        <strong>Sum is :</strong> @Model.result
+    </div>
+}
